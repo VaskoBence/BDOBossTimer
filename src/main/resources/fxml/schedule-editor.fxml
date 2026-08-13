@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hu.bence.bdotimer.controller.ScheduleEditorController"
+      prefWidth="480"
+      prefHeight="600"
+      spacing="10"
+      styleClass="dialog-root">
+
+    <padding>
+        <Insets top="10"
+                right="14"
+                bottom="12"
+                left="14"/>
+    </padding>
+
+
+    <!-- DRAG AREA -->
+
+    <Region prefHeight="8"
+            minHeight="8"
+            maxHeight="8"
+            onMousePressed="#startDrag"
+            onMouseDragged="#dragWindow"/>
+
+
+    <!-- SCHEDULE -->
+
+    <TableView fx:id="scheduleTable"
+               VBox.vgrow="ALWAYS"
+               minHeight="360">
+
+        <columns>
+
+            <TableColumn fx:id="bossColumn"
+                         text="Boss"
+                         prefWidth="220"/>
+
+            <TableColumn fx:id="dayColumn"
+                         text="Day"
+                         prefWidth="125"/>
+
+            <TableColumn fx:id="timeColumn"
+                         text="Time"
+                         prefWidth="75"/>
+
+        </columns>
+
+    </TableView>
+
+
+    <Separator styleClass="dialog-separator"/>
+
+
+    <!-- BOSS -->
+
+    <HBox alignment="CENTER_LEFT"
+          spacing="10">
+
+        <Label text="Boss"
+               prefWidth="45"
+               styleClass="setting-label"/>
+
+        <TextField fx:id="bossNameField"
+                   promptText="Boss name"
+                   HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+
+    <!-- DAY -->
+
+    <HBox alignment="CENTER_LEFT"
+          spacing="10">
+
+        <Label text="Day"
+               prefWidth="45"
+               styleClass="setting-label"/>
+
+        <ComboBox fx:id="dayComboBox"
+                  prefWidth="160"/>
+
+    </HBox>
+
+
+    <!-- TIME -->
+
+    <HBox alignment="CENTER_LEFT"
+          spacing="10">
+
+        <Label text="Time"
+               prefWidth="45"
+               styleClass="setting-label"/>
+
+        <TextField fx:id="timeField"
+                   text="20:00"
+                   prefWidth="90"/>
+
+    </HBox>
+
+
+    <!-- ACTIONS -->
+
+    <HBox alignment="CENTER_RIGHT"
+          spacing="7">
+
+        <Button text="Add"
+                styleClass="bdo-button"
+                onAction="#addBoss"/>
+
+        <Button text="Edit selected"
+                styleClass="bdo-button"
+                onAction="#editSelectedBoss"/>
+
+        <Button text="Remove"
+                styleClass="bdo-button, danger-button"
+                onAction="#removeSelectedBoss"/>
+
+    </HBox>
+
+
+    <Separator styleClass="dialog-separator"/>
+
+
+    <HBox alignment="CENTER_RIGHT">
+
+        <Button text="Close"
+                styleClass="bdo-button"
+                onAction="#close"/>
+
+    </HBox>
+
+</VBox>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hu.bence.bdotimer.controller.MainWindowController"
+      prefWidth="330"
+      styleClass="root-panel">
+
+
+    <!-- ========================= -->
+    <!-- CUSTOM TITLE BAR          -->
+    <!-- ========================= -->
+
+    <HBox alignment="CENTER_LEFT"
+          styleClass="title-bar"
+          onMousePressed="#startDrag"
+          onMouseDragged="#dragWindow">
+
+        <Label text="BDO BOSS TIMER"
+               styleClass="window-title"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Button text="⚙"
+                styleClass="title-button"
+                onAction="#openSettings"/>
+
+        <Button text="×"
+                styleClass="close-button"
+                onAction="#hideWindow"/>
+
+    </HBox>
+
+
+    <!-- ========================= -->
+    <!-- CONTENT                   -->
+    <!-- ========================= -->
+
+    <VBox alignment="TOP_CENTER"
+          spacing="10"
+          styleClass="content-panel">
+
+        <padding>
+            <Insets top="10"
+                    right="12"
+                    bottom="10"
+                    left="12"/>
+        </padding>
+
+
+        <!-- NEXT BOSS -->
+
+        <VBox alignment="CENTER"
+              spacing="7"
+              styleClass="next-boss-panel">
+
+            <padding>
+                <Insets top="13"
+                        right="12"
+                        bottom="13"
+                        left="12"/>
+            </padding>
+
+            <Label text="NEXT BOSS"
+                   styleClass="section-title"/>
+
+            <Label fx:id="bossNameLabel"
+                   styleClass="boss-name"
+                   wrapText="true"/>
+
+            <Label fx:id="countdownLabel"
+                   styleClass="countdown"/>
+
+            <Label fx:id="spawnTimeLabel"
+                   styleClass="secondary-text"/>
+
+        </VBox>
+
+
+        <Region prefHeight="1"
+                maxHeight="1"
+                styleClass="separator"/>
+
+
+        <!-- UPCOMING -->
+
+        <Label text="UPCOMING"
+               styleClass="section-title"/>
+
+
+        <VBox fx:id="upcomingContainer"
+              spacing="9"
+              fillWidth="true"/>
+
+
+        <Button text="Edit Schedule"
+                styleClass="bdo-button, schedule-button"
+                onAction="#openScheduleEditor"/>
+
+    </VBox>
+
+</VBox>

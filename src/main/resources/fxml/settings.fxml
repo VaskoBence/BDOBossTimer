@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hu.bence.bdotimer.controller.SettingsController"
+      prefWidth="330"
+      spacing="10"
+      styleClass="dialog-root">
+
+    <padding>
+        <Insets top="18"
+                right="20"
+                bottom="16"
+                left="20"/>
+    </padding>
+
+    <Region prefHeight="8"
+            minHeight="8"
+            maxHeight="8"
+            onMousePressed="#startDrag"
+            onMouseDragged="#dragWindow"/>
+
+    <!-- ALERTS -->
+
+    <Label text="ALERTS"
+           styleClass="dialog-section-title"/>
+
+    <VBox spacing="7">
+
+        <CheckBox fx:id="alert60CheckBox"
+                  text="60 minutes before"/>
+
+        <CheckBox fx:id="alert30CheckBox"
+                  text="30 minutes before"/>
+
+        <CheckBox fx:id="alert15CheckBox"
+                  text="15 minutes before"/>
+
+    </VBox>
+
+
+    <Separator styleClass="dialog-separator"/>
+
+
+    <!-- SOUND -->
+
+    <Label text="SOUND"
+           styleClass="dialog-section-title"/>
+
+    <CheckBox fx:id="soundEnabledCheckBox"
+              text="Enable sound"
+              onAction="#updateSoundControls"/>
+
+
+    <HBox alignment="CENTER_LEFT"
+          spacing="12">
+
+        <Label text="Sound"
+               prefWidth="65"
+               styleClass="setting-label"/>
+
+        <ComboBox fx:id="soundComboBox"
+                  prefWidth="190"/>
+
+    </HBox>
+
+
+    <HBox alignment="CENTER_LEFT"
+          spacing="12">
+
+        <Label text="Volume"
+               prefWidth="65"
+               styleClass="setting-label"/>
+
+        <Slider fx:id="volumeSlider"
+                min="0"
+                max="100"
+                blockIncrement="5"
+                prefWidth="190"/>
+
+    </HBox>
+
+
+    <HBox alignment="CENTER_RIGHT">
+
+        <Button fx:id="testSoundButton"
+                text="Test Sound"
+                styleClass="bdo-button"
+                onAction="#testSound"/>
+
+    </HBox>
+
+
+    <Separator styleClass="dialog-separator"/>
+
+
+    <!-- WIDGET -->
+
+    <Label text="WIDGET"
+           styleClass="dialog-section-title"/>
+
+    <CheckBox fx:id="alwaysOnTopCheckBox"
+              text="Always on top"/>
+
+
+    <!-- BUTTONS -->
+
+    <HBox alignment="CENTER_RIGHT"
+          spacing="8">
+
+        <Button text="Cancel"
+                styleClass="bdo-button"
+                onAction="#cancel"/>
+
+        <Button text="Save"
+                styleClass="bdo-button"
+                onAction="#save"/>
+
+    </HBox>
+
+</VBox>

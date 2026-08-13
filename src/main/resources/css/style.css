@@ -1,0 +1,620 @@
+/* =========================================================
+   COLOR PALETTE
+
+   Main background:   #0d0e10
+   Dialog background: #101114
+   Panel:             #151619
+   Raised / Input:    #1b1c20
+   Hover:             #25262b
+   Border:            #3c3d43
+   Gold:              #caa65f
+   Main text:         #eeeeee
+   Secondary text:    #a4a5aa
+   Cream timer:       #f0dfbf
+   ========================================================= */
+
+
+/* =========================================================
+   MAIN WINDOW
+   ========================================================= */
+
+.root-panel {
+    -fx-background-color: #0d0e10;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+}
+
+
+/* =========================================================
+   MAIN TITLE BAR
+   ========================================================= */
+
+.title-bar {
+    -fx-background-color: #0d0e10;
+
+    -fx-padding: 5px 5px 4px 10px;
+
+    -fx-spacing: 3px;
+}
+
+
+.window-title {
+    -fx-font-family: "Serif";
+
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #a4a5aa;
+}
+
+
+.title-button,
+.close-button {
+    -fx-background-color: transparent;
+
+    -fx-border-color: transparent;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-padding: 3px 8px;
+
+    -fx-cursor: hand;
+}
+
+
+.title-button {
+    -fx-font-size: 15px;
+}
+
+
+.title-button:hover {
+    -fx-background-color: #25262b;
+}
+
+
+.close-button {
+    -fx-font-size: 18px;
+}
+
+
+.close-button:hover {
+    -fx-background-color: #652f31;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.content-panel {
+    -fx-background-color: #0d0e10;
+}
+
+
+/* =========================================================
+   NEXT BOSS PANEL
+   ========================================================= */
+
+.next-boss-panel {
+    -fx-background-color: #151619;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+}
+
+
+.section-title {
+    -fx-font-family: "Serif";
+
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #caa65f;
+}
+
+
+.boss-name {
+    -fx-font-family: "Serif";
+
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-alignment: center;
+}
+
+
+.countdown {
+    -fx-font-family: "Serif";
+
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #f0dfbf;
+}
+
+
+.secondary-text {
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #a4a5aa;
+}
+
+
+/* =========================================================
+   SEPARATOR
+   ========================================================= */
+
+.separator {
+    -fx-background-color: #3c3d43;
+
+    -fx-pref-height: 1px;
+    -fx-max-height: 1px;
+}
+
+
+/* =========================================================
+   UPCOMING BOSSES
+   ========================================================= */
+
+.upcoming-boss {
+    -fx-padding: 2px 3px 2px 3px;
+}
+
+
+.upcoming-boss-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #eeeeee;
+}
+
+
+.upcoming-boss-time {
+    -fx-font-size: 12px;
+
+    -fx-text-fill: #a4a5aa;
+}
+
+
+/* =========================================================
+   EDIT SCHEDULE BUTTON
+   ========================================================= */
+
+.schedule-button {
+    -fx-background-color: #1b1c20;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #d8d8da;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+
+    -fx-padding: 6px 13px;
+
+    -fx-cursor: hand;
+}
+
+
+.schedule-button:hover {
+    -fx-background-color: #25262b;
+
+    -fx-border-color: #caa65f;
+
+    -fx-text-fill: #caa65f;
+}
+
+
+.schedule-button:pressed {
+    -fx-background-color: #303136;
+}
+
+
+/* =========================================================
+   OLD LINK BUTTON
+   ========================================================= */
+
+.link-button {
+    -fx-background-color: transparent;
+
+    -fx-border-color: transparent;
+
+    -fx-text-fill: #a4a5aa;
+
+    -fx-font-size: 11px;
+
+    -fx-padding: 5px;
+
+    -fx-cursor: hand;
+}
+
+
+.link-button:hover {
+    -fx-text-fill: #caa65f;
+}
+
+
+/* =========================================================
+   SETTINGS + SCHEDULE EDITOR
+   ========================================================= */
+
+.dialog-root {
+    -fx-background-color: #101114;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+}
+
+
+.dialog-section-title {
+    -fx-font-family: "Serif";
+
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #caa65f;
+}
+
+
+.setting-label {
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #a4a5aa;
+}
+
+
+.dialog-separator .line {
+    -fx-border-color: #3c3d43;
+
+    -fx-border-width: 1px 0 0 0;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.bdo-button {
+    -fx-background-color: #1b1c20;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+
+    -fx-padding: 7px 14px;
+
+    -fx-cursor: hand;
+}
+
+
+.bdo-button:hover {
+    -fx-background-color: #25262b;
+
+    -fx-border-color: #caa65f;
+}
+
+
+.bdo-button:pressed {
+    -fx-background-color: #303136;
+}
+
+
+.danger-button:hover {
+    -fx-background-color: #542c2f;
+
+    -fx-border-color: #a55055;
+}
+
+
+/* =========================================================
+   CHECKBOX
+   ========================================================= */
+
+.check-box {
+    -fx-font-size: 14px;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-cursor: hand;
+}
+
+
+.check-box .box {
+    -fx-background-color: #151619;
+
+    -fx-border-color: #55565d;
+    -fx-border-width: 1px;
+
+    -fx-min-width: 18px;
+    -fx-min-height: 18px;
+
+    -fx-pref-width: 18px;
+    -fx-pref-height: 18px;
+
+    -fx-max-width: 18px;
+    -fx-max-height: 18px;
+}
+
+
+.check-box:hover .box {
+    -fx-border-color: #caa65f;
+}
+
+
+.check-box:selected .box {
+    -fx-background-color: #242529;
+
+    -fx-border-color: #caa65f;
+}
+
+
+.check-box:selected .mark {
+    -fx-background-color: #caa65f;
+}
+
+
+/* =========================================================
+   SLIDER
+   ========================================================= */
+
+.slider .track {
+    -fx-background-color: #44454c;
+
+    -fx-pref-height: 4px;
+}
+
+
+.slider .thumb {
+    -fx-background-color: #caa65f;
+
+    -fx-background-radius: 10px;
+
+    -fx-pref-width: 18px;
+    -fx-pref-height: 18px;
+}
+
+
+.slider .thumb:hover {
+    -fx-background-color: #e0c57f;
+}
+
+
+/* =========================================================
+   COMBO BOX
+   ========================================================= */
+
+.combo-box {
+    -fx-background-color: #1b1c20;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+
+    -fx-cursor: hand;
+}
+
+
+.combo-box:hover {
+    -fx-border-color: #caa65f;
+}
+
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-padding: 5px 8px;
+}
+
+
+.combo-box .arrow-button {
+    -fx-background-color: #1b1c20;
+}
+
+
+.combo-box .arrow {
+    -fx-background-color: #caa65f;
+}
+
+
+.combo-box-popup .list-view {
+    -fx-background-color: #151619;
+
+    -fx-border-color: #3c3d43;
+}
+
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #151619;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-padding: 6px 8px;
+}
+
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #25262b;
+
+    -fx-text-fill: #caa65f;
+}
+
+
+/* =========================================================
+   TEXT FIELD
+   ========================================================= */
+
+.text-field {
+    -fx-background-color: #1b1c20;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #eeeeee;
+
+    -fx-prompt-text-fill: #74757b;
+
+    -fx-padding: 6px 8px;
+}
+
+
+.text-field:focused {
+    -fx-border-color: #caa65f;
+}
+
+
+/* =========================================================
+   TABLE VIEW / SCHEDULE EDITOR
+   ========================================================= */
+
+.table-view {
+    -fx-background-color: #101114;
+
+    -fx-border-color: #3c3d43;
+    -fx-border-width: 1px;
+
+    -fx-control-inner-background: #101114;
+
+    -fx-table-cell-border-color: transparent;
+
+    -fx-background-insets: 0;
+
+    -fx-padding: 0;
+}
+
+
+/* Header background */
+
+.table-view .column-header-background {
+    -fx-background-color: #0b0c0e;
+}
+
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #0b0c0e;
+
+    -fx-border-color: #3c3d43;
+
+    -fx-border-width: 0 0 1px 0;
+}
+
+
+.table-view .column-header .label {
+    -fx-text-fill: #caa65f;
+
+    -fx-font-weight: bold;
+}
+
+
+/* Normal row */
+
+.table-row-cell {
+    -fx-background-color: #131417;
+
+    -fx-text-background-color: #eeeeee;
+
+    -fx-border-color: transparent;
+}
+
+
+/* Alternating row */
+
+.table-row-cell:odd {
+    -fx-background-color: #17181c;
+}
+
+
+/* Hover */
+
+.table-row-cell:hover {
+    -fx-background-color: #222328;
+}
+
+
+/* Selected */
+
+.table-row-cell:selected {
+    -fx-background-color: #302d26;
+}
+
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #f4eee2;
+}
+
+
+.table-cell {
+    -fx-text-fill: #eeeeee;
+
+    -fx-border-color: transparent;
+
+    -fx-padding: 6px 8px;
+}
+
+
+/* =========================================================
+   TABLE PLACEHOLDER
+   ========================================================= */
+
+.table-view .placeholder .label {
+    -fx-text-fill: #a4a5aa;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+.scroll-bar {
+    -fx-background-color: #101114;
+}
+
+
+.scroll-bar .track {
+    -fx-background-color: #101114;
+}
+
+
+.scroll-bar .thumb {
+    -fx-background-color: #3c3d43;
+}
+
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #55565d;
+}
+
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: #101114;
+
+    -fx-border-color: transparent;
+}
+
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: #a4a5aa;
+}
+
+
+/* =========================================================
+   DISABLED CONTROLS
+   ========================================================= */
+
+.combo-box:disabled,
+.slider:disabled,
+.bdo-button:disabled {
+    -fx-opacity: 0.45;
+}
